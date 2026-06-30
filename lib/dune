@@ -1,0 +1,9 @@
+(library
+ (name orderbook)
+ (preprocess
+  (pps ppx_expect)))
+
+(env
+ (dev
+  (flags
+   (:standard -w +a-4-9-26-27-32-33-37-39-40-41-42-44-45-48-69-70))))
